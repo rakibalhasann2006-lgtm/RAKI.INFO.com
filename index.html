@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAKIB INFO</title>
+    <style>
+        /* Base Reset & Variables */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --bg-color: #0a0a0a;
+            --card-bg: #141414;
+            --border-color: #2c2c2c;
+            --text-primary: #ffffff;
+            --text-secondary: #a0a0a0;
+            --accent: #ffffff;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            padding: 2rem;
+        }
+
+        /* --- Opening Animation Styles --- */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Main Container */
+        .container {
+            width: 100%;
+            max-width: 1000px;
+            animation: fadeInUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        /* Header / Website Name */
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+            animation: fadeInDown 1s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            font-weight: 900;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            border-bottom: 2px solid var(--accent);
+            display: inline-block;
+            padding-bottom: 0.5rem;
+        }
+
+        /* 4 Box Grid Layout */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Box Styling */
+        .box {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 2.5rem;
+            border-radius: 8px;
+            transition: all 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .box:hover {
+            border-color: var(--accent);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.05);
+        }
+
+        /* List Text Styling inside boxes */
+        .info-list {
+            list-style: none;
+        }
+
+        .info-list li {
+            font-size: 1.05rem;
+            margin-bottom: 0.8rem;
+            line-height: 1.6;
+            border-left: 2px solid var(--border-color);
+            padding-left: 10px;
+        }
+
+        .info-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Box 4 Specific Center Styling */
+        .box-centered {
+            align-items: center;
+            text-align: center;
+            min-height: 180px;
+        }
+
+        .box-centered h2 {
+            font-size: 1.4rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>RAKIB INFO</h1>
+        </header>
+
+        <main class="grid">
+            <!-- Box 1 -->
+            <div class="box">
+                <ul class="info-list">
+                    <li><strong>NAME:</strong> RAKIB AL HASHAN</li>
+                    <li><strong>CLASS:</strong> FUCK</li>
+                    <li><strong>NATIONALITY:</strong> NIGERIAN</li>
+                    <li><strong>FAV FOOD:</strong> BIRI</li>
+                    <li><strong>WISH:</strong> KYSARI KHANKI JONI MORE</li>
+                </ul>
+            </div>
+
+            <!-- Box 2 -->
+            <div class="box">
+                <ul class="info-list">
+                    <li>STUDENT OF HOGAMARA SCHOOL</li>
+                    <li>PROGRAMMER</li>
+                    <li>EXPART IN C# & C++</li>
+                    <li>GORIB HOTE PARI BUT BOROLOK NA</li>
+                </ul>
+            </div>
+
+            <!-- Box 3 -->
+            <div class="box">
+                <ul class="info-list">
+                    <li><strong>GMAIL:</strong> rakibalhasann2006@gmail.com</li>
+                    <li><strong>WHATSAPP:</strong> 01615017813</li>
+                    <li><strong>INSTAGRAM:</strong> rakibraka19</li>
+                    <li><strong>FACEBOOK:</strong> RAKIB AL HASAN</li>
+                </ul>
+            </div>
+
+            <!-- Box 4 (Centered Text) -->
+            <div class="box box-centered">
+                <h2>WEBSITE DESIGNER: RAKIB</h2>
+                <h2>FUCK YOU</h2>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
